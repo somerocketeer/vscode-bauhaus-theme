@@ -1,0 +1,29 @@
+{
+  "name": "bauhaus-theme",
+  "displayName": "Bauhaus",
+  "publisher": "mcw",
+  "description": "Bauhaus dark theme (warm coral/sand accents, cool slate surfaces)",
+  "version": "0.1.0",
+  "engines": {
+    "vscode": ">=1.70.0"
+  },
+  "categories": ["Themes"],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Bauhaus",
+        "uiTheme": "vs-dark",
+        "path": "./themes/bauhaus-color-theme.json"
+      }
+    ]
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/somerocketeer/vscode-bauhaus-theme"
+  },
+  "bugs": {
+    "url": "https://github.com/somerocketeer/vscode-bauhaus-theme/issues"
+  },
+  "homepage": "https://github.com/somerocketeer/vscode-bauhaus-theme",
+  "keywords": ["theme", "bauhaus", "omarchy"]
+}

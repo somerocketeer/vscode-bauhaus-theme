@@ -1,0 +1,18 @@
+node_modules/
+.vscode/
+.vscode-test/
+.gitignore
+.eslintignore
+.prettierignore
+**/*.map
+**/*.ts
+**/*.tsbuildinfo
+**/*.log
+.yarn/
+
+# keep the theme JSON and manifest only
+!package.json
+!themes/
+!README.md
+!CHANGELOG.md
+!LICENSE
